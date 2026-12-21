@@ -1,0 +1,29 @@
+{
+  "name": "Miku-fy",
+  "manufacturer": "ko10ok",
+  "version": "0.2.1",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "KBRi",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Miku-fy",
+  "knobs": [
+    { "parameter": 0, "label": "Mix" },
+    { "parameter": 1, "label": "Voices" },
+    { "parameter": 2, "label": "Glide" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "FFT/H" },
+    { "parameter": 4, "label": "Harm" },
+    { "parameter": 5, "label": "Detect" }
+  ],
+  "file32": "VST/miku-fy-arm32.so",
+  "file64": "VST/miku-fy-arm64.so",
+  "description": "ko10ok Miku-fy: procedurally synthesized vowel-like FX. Center-pan Mix crossfades from dry-only to wet-only. Voices, Glide; Shift: FFT Speed, Harmonics, Detect. No recorded artist samples; experimental prototype.",
+  "author": "ko10ok",
+  "url": "",
+  "license": "MIT"
+}

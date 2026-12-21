@@ -1,0 +1,29 @@
+{
+  "kit": "mpc-red",
+  "pages": [
+    {
+      "name": "MIKU-FY",
+      "controls": [
+        { "param": "Mix", "widget": "knob" },
+        { "param": "Voices", "widget": "knob" },
+        { "param": "Glide", "widget": "knob" },
+        "empty"
+      ]
+    },
+    {
+      "name": "TRACKING",
+      "controls": [
+        { "param": "FFT Speed", "widget": "knob" },
+        { "param": "Harmonics", "widget": "knob" },
+        { "param": "Detect", "widget": "knob" },
+        "empty"
+      ]
+    }
+  ],
+  "style": {
+    "background": "ff1e1d1e",
+    "accent": "ffd31145",
+    "text": "ffffffff",
+    "muted": "ff9d9da0"
+  }
+}
