@@ -106,8 +106,8 @@ public:
             wetL=std::tanh(wetL*.28f)*(1.f/.28f);wetR=std::tanh(wetR*.28f)*(1.f/.28f);
                         const float mixed=energy>1.e-7f||rawDry?.001f:0.f;
             wet_.setTarget(mixed);wet_.process();
-            // Rounded balance law: an end fader is silent even while the smoothed parameter is moving.
-            const float dry=std::clamp(1.f-2.f*mix,0.f,1.f),wet=std::clamp(2.f*mix-1.f,0.f,1.f);
+            // Linear fader balance in amplitude: 0% dry only, 50% equal dry/wet, 100% wet only.
+            const float dry=1.f-mix,wet=mix;
             const float l=wl*dry+wetL*.28f*wet;
             const float r=wr*dry+wetR*.28f*wet;
             if(ctx.outputs[0])ctx.outputs[0][i]=std::isfinite(l)?std::clamp(l,-1.f,1.f):0.f;
